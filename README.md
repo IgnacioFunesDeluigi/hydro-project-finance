@@ -2,7 +2,7 @@
 If a river's flow is less reliable than the bank assumes, how much less debt can the power plant take on?
 
 ## Project status:
-v1.0 (November 2026): hydrology, financial model and Monte Carlo complete. Planned: v2 (flood risk with the thesis design-storm methods, country risk) and v3 (generative flow model)
+v1.0 (December 2026): hydrology, financial model and Monte Carlo complete. Hydrology reviewed by Dr. C. Catalini (personal communication, 22/10/2026); project finance review in progress. Planned: v2 (flood risk with the thesis design-storm methods, country risk) and v3 (generative flow model)
 
 ## Question and hypotheses:
  - Question: How much senior debt can a run-of-river power plant of approximately 10 MW on an Argentine river (with actual daily flow records) sustain, when sized based on a minimum DSCR calculated against P90 energy production; and what is the probability of breaching the DSCR covenant when historical hydrological variability is simulated?
@@ -80,7 +80,7 @@ Scenarios:
  - At 65 USD/MWh the project does not pay its cost of capital: project IRR 1.28%, equity IRR 0.37% (P90 case). The LCOE (P50, 9%) is 93.8 USD/MWh.
  - Required tariff (sponsor case, P50 energy with P90 debt, D28):
     - 100.77 USD/MWh for a project IRR equal to the cost of debt (9%).
-    - 159.90 USD/MWh for an equity IRR equal to the hurdle rate (18.88%, Damodaran estimate, VERIFICAR).
+    - 159.90 USD/MWh for an equity IRR equal to the hurdle rate (18.88%, Damodaran estimate, to be verified).
     - Both are far above the 49-66 USD/MWh of MATER contracts in 2025 (wind and solar): this plant could not win a contract at those prices.
  - At 159.90 USD/MWh the debt reduction falls to 20.24% on the DSCR alone, because of operating leverage: fixed O&M weighs less as the price rises, so CFADS falls less than proportionally to energy (limit about 21%). The actual reduction is 9.31%, because the P50 debt hits the 70% gearing limit.
  - Most material assumption: the ecological flow. At 20% of the mean flow, P90 debt falls from 8.04 to 5.22 USD M (−35%), more than any financial sensitivity (price ±10%: ±18%; CAPEX ±15%: about ±12%).
@@ -138,7 +138,7 @@ Scenarios:
  - Conduct a robustness test by removing the 1967–1972 drought period from the corresponding time series.
 
 ## Principal assumptions and limitations:
- - No official source was found that establishes a specific value or methodology for determining the ecological flow. Tennant 10% (VERIFICAR: no local regulation found); it is the most material assumption: at 20%, P90 falls 19.4% 
+ - No official source was found that establishes a specific value or methodology for determining the ecological flow. Tennant 10% (estimate, to be verified: no local regulation found); it is the most material assumption: at 20%, P90 falls 19.4% 
  - A constant value of η is assumed, even though many sources state that the efficiency ‘η’ varies depending on the flow rate entering the turbine.
  - A “head” value is set, and it is calculated based on a power output of 10 MW. This is a design parameter for a hypothetical power plant. The relevant limitation is that, with a low head and high flow rate, the cost per installed kW is higher (IRENA 2012, section 4.1): a factor that is factored into the CAPEX for stage 2.
  - We are assuming a hypothetical plant (one that does not currently exist), and it is also understood that all parameters that cannot be changed after the plant is built are fixed (such as the type of turbine, for example).
@@ -148,7 +148,7 @@ Scenarios:
  - The power plant loses money during the dry semesters from years 13 to 20. This is not a problem for the bank, but it is for the sponsor.
  - Bootstrapping cannot generate years that are drier than those in the historical record, as it is based on the historical series of years.
  - Country risk, the exchange rate, and the energy buyer's risk have not yet been modeled.
- - Financial model: no terminal value; price fixed in nominal USD during the contract; spot exposure after the contract only as a sensitivity (D27); the equity hurdle rate is an estimate (VERIFICAR); the required tariffs come from manual Goal Seek rounds (±0.10 USD/MWh). Full list in the [model book](docs/model_book.md), section 10.
+ - Financial model: no terminal value; price fixed in nominal USD during the contract; spot exposure after the contract only as a sensitivity (D27); the equity hurdle rate is an estimate, to be verified; the required tariffs come from manual Goal Seek rounds (±0.10 USD/MWh). Full list in the [model book](docs/model_book.md), section 10.
  - The covenant-breach tail rests on two years of a single drought (1969 and 1971, 1967–1972 episode)
  - Tax treatment (D19) not reviewed by an accountant
 

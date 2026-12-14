@@ -1043,9 +1043,19 @@ MECHANISM 2 : SPEARMAN'S CORRELATION:
 **Source:**
 - Own criteria
 
-## D41 
+## D41 · 2026-12-14 · v1.0 published without project finance review; hydrology reviewed by Dr. C. Catalini (personal communication, 22/10/2026); PF review in progress
+
+**Decision:**
+- Publish v1.0 without an external project finance review, declaring the review status in the README.
+
+**Why:**
+- No PF reviewer secured before v1.0; applications already link to the repo; the hydrology module was reviewed by Dr. Catalini.
+
+**Source:**
+- Own criteria
 
 ## D42 · 2026-11-17 · Pre-registered predictions for Influence analysis: excluding the 1967–1972 drought [EST]
+
 **Decisions and Why:**
 - P90 debt is fixed: With fixed debt, you measure only the effect of the sample.
 - The hydrological years 1967 through 1972, inclusive, identified by the year in which they end (the designation for which can be found in D6),  will be excluded.
